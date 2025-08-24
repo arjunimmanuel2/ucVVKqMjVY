@@ -1,0 +1,19 @@
+```python
+import random
+
+animals = ["cat", "dog", "rabbit", "hamster", "turtle"]
+random_animal = random.choice(animals)
+
+if random_animal == "cat":
+    print("Meow")
+elif random_animal == "dog":
+    print("Woof")
+else:
+    print("I am a", random_animal)
+
+for i in range(5):
+    print("Number:", i)
+
+while random.randint(1, 10) != 5:
+    print("Random number is not 5")
+```
